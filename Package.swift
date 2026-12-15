@@ -11,8 +11,8 @@ let package = Package(
         .library(name: "ImageEditUI", targets: ["ImageEditUI"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/fuyunpeng/ZipVaneL10n.git", from: "0.1.0"),
-        .package(url: "https://github.com/fuyunpeng/AlertKit.git", from: "0.1.0"),
+        .package(url: "https://github.com/Fyp111/ZipVaneL10n.git", from: "0.1.0"),
+        .package(url: "https://github.com/Fyp111/AlertKit.git", from: "0.1.0"),
     ],
     targets: [
         .target(name: "ImageEditCore"),
