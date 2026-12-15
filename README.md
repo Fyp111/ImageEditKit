@@ -1,5 +1,7 @@
 # ImageEditKit
 
+[![CI](https://github.com/Fyp111/ImageEditKit/actions/workflows/ci.yml/badge.svg)](https://github.com/Fyp111/ImageEditKit/actions/workflows/ci.yml)
+
 面向 SwiftUI 的图片编辑能力包，包含纯 Swift 编辑引擎和开箱即用的编辑器界面。
 
 ## 定位（先看这里）
